@@ -1,0 +1,77 @@
+# D — Diagrama AS-IS da jornada e de suas dependências
+
+**Aluno:** Anderson Wesney de Almeida Souza. **Serviço:** Seguro-Desemprego pelo CAIXA Cidadão/URA.
+
+Derivado da [matriz C](C_blueprint_asis.md) e das decisões delegadas P1–P6 em [C_grill_transcript.md](C_grill_transcript.md). Setas entre etapas representam percurso conceitual; setas pontilhadas representam interações/dependências classificadas. Não significam API, compartilhamento de histórico ou transferência automática comprovada.
+
+```mermaid
+flowchart TB
+  subgraph J["Ações do Trabalhador requerente — busca do canal e uma interação"]
+    E1["E1 Localizar canal"] --> E2["E2 Ligar e navegar"]
+    E2 -->|"identificação solicitada [C]"| E3["E3 Fornecer dados"]
+    E2 -->|"quando E3 não se aplica; rota exata ?"| E4["E4 Ouvir informação inicial"]
+    E3 --> E4
+    E4 -->|"ramo humano, se disponível [C]"| E5["E5 Solicitar e aguardar humano"]
+    E5 -->|"atendimento ocorre [C]"| E6["E6 Explicar dúvida e ouvir orientação"]
+    E4 -->|"encerra após informação"| E7["E7 Encerrar interação"]
+    E6 --> E7
+    E2 -.->|"abandono possível"| E7
+    E5 -.->|"abandono possível"| E7
+  end
+
+  subgraph F["Frontstage — além da linha de interação"]
+    SITE["Informação pública da CAIXA"]
+    URA["URA CAIXA Cidadão"]
+    HUM["Atendente CAIXA Cidadão"]
+  end
+  E1 -.->|"consulta canal [D]"| SITE
+  E2 -.->|"seleção / opções [C]"| URA
+  E3 -.->|"dados solicitados [C]"| URA
+  URA -.->|"informação apresentada [D/C]"| E4
+  URA -.->|"caminho de transferência do caso [C]"| E5
+  E6 -.->|"explica dúvida [C]"| HUM
+  HUM -.->|"orientação ouvida [D/C]"| E6
+
+  subgraph B["Backstage — abaixo da linha de visibilidade"]
+    PUB["Manter publicação [I]"]
+    ROT["Tratar seleção e encaminhar contato [I]"]
+    CONS["Localizar / consultar informação [C/I]"]
+  end
+  SITE -.->|"depende de"| PUB
+  URA -.->|"depende de"| ROT
+  URA -.->|"resposta depende de [I]"| CONS
+  HUM -.->|"consulta interna [C]; tela ?"| CONS
+
+  subgraph S["Processos de suporte — abaixo da linha de interação interna"]
+    CONT["Meios de publicação e conteúdo [I]"]
+    TEL["Telefonia / URA / capacidade de atendimento [I]"]
+    DADOS["Mecanismos de consulta e informação do benefício [I]"]
+    GUIA["Sistemas e conteúdo de orientação [C/I]"]
+  end
+  PUB -.->|"requer [I]"| CONT
+  ROT -.->|"requer [I]"| TEL
+  CONS -.->|"requer [I]"| DADOS
+  CONS -.->|"requer [C/I]"| GUIA
+  CONT -.->|"base compartilhada / coerência: ?"| GUIA
+
+  FP1["FP1 Opção ou mensagem não compreendida; barreira auditiva"]
+  FP2["FP2 Informação indisponível ou não localizada"]
+  FP3["FP3 Próximo passo não compreendido"]
+  FP4["FP4 Espera / abandono no ramo humano"]
+  E2 -.-> FP1
+  E4 -.-> FP1
+  E3 -.-> FP2
+  E6 -.-> FP2
+  E4 -.-> FP3
+  E6 -.-> FP3
+  E5 -.-> FP4
+  E7 -.->|"consequência possível, fora da chamada"| EXT["Recontato ou procura de outro canal"]
+```
+
+**Evidências perceptíveis:** E1 tem número e informação publicada; E2 tem opções sonoras descritas no caso; E3 tem pedido de dados; E4 tem mensagem; E5 tem indicação de espera/transferência descrita, sem mensagem exata confirmada; E6 tem voz/orientação; E7 tem orientação retida ou dúvida aberta. Essa camada está detalhada na matriz C para não confundir meios internos com o que a pessoa percebe.
+
+**D/C/I/?** conservam o significado da pesquisa e do blueprint. Todos os nomes de etapas, interfaces, atividades, suportes e falhas derivam de P1–P6. A seta E2→E4 representa o caráter condicional de E3; sua rota operacional exata não foi documentada. O ramo E4→E5→E6 é do caso acadêmico, sem assegurar transbordo atual universal.
+
+A chamada termina em E7, inclusive quando abandonada. EXT é uma consequência externa, não oitava etapa da mesma interação. MTE/Rede SINE, SAC CAIXA e Ouvidoria CAIXA podem ser contexto de destino conforme a competência; não há seta direta de integração interna com esses órgãos. Omitir do fluxo uma organização de governança não elimina seu papel no mapa de atores do 2.1.
+
+Nenhuma duração, frequência, base de dados nominal ou mecanismo de autenticação foi inventado. O diagrama registra o AS-IS reconstruído documentalmente e suas incertezas, sem inserir como práticas correntes as melhorias propostas no exercício anterior.
