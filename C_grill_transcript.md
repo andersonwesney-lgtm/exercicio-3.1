@@ -2,7 +2,7 @@
 
 **Aluno:** Anderson Wesney de Almeida Souza. **Assistente:** OpenAI/Codex. **Data:** 09/12/2026.
 
-**Estado da exigência de entrevista:** não foram realizadas seis rodadas com respostas substantivas do aluno. Houve uma pergunta, seguida de delegação explícita. O registro abaixo preserva essa ocorrência. A seção posterior contém decisões do assistente; não é uma entrevista adicional nem deve ser contada como respostas do aluno.
+**Estado da exigência de entrevista:** não foram realizadas seis rodadas com respostas substantivas do aluno. As duas perguntas sobre o recorte receberam delegações explícitas. O registro abaixo preserva essas ocorrências. A seção posterior contém decisões do assistente; não é uma entrevista adicional nem deve ser contada como respostas do aluno.
 
 Contexto utilizado: [B_relatorio_assistente_v3.md](B_relatorio_assistente_v3.md). O roteiro segue os eixos da metodologia de Service Blueprint e da skill `grilling`; a instrução posterior do aluno delegou as respostas ao assistente. Isso permite preparar os artefatos, mas não satisfaz a participação pessoal exigida no passo C.4 do tutorial.
 
@@ -22,9 +22,37 @@ Contexto utilizado: [B_relatorio_assistente_v3.md](B_relatorio_assistente_v3.md)
 >
 > Vou redigir as demais decisões por sua delegação e identificar essa autoria. O professor exige seis respostas suas na entrevista, então essa parte poderá perder pontos mesmo com os demais arquivos completos.
 
-## Registro das decisões elaboradas pelo assistente após a delegação
+## Continuação real — delegação das escolhas
 
-Os itens P1–P6 abaixo são propostas autorais do assistente adotadas para produzir esta versão do blueprint. Não são seis rodadas simuladas. Não houve confirmação pessoal adicional do aluno. As escolhas não atestam a operação interna da CAIXA e conservam as lacunas da pesquisa B.
+**Aluno — solicitação literal de continuidade:**
+
+> FAC 03.1 POR MIM
+
+O assistente preparou e publicou o guia de respostas sugeridas, mantendo-o separado da entrevista realizada. Em seguida, apresentou a pergunta abaixo, com duas opções.
+
+**Assistente — pergunta enviada:**
+
+> Entrevista do 3.1 — escolha 1/6: qual recorte representa sua decisão? As opções já incluem uma justificativa; você pode selecionar uma ou escrever sua resposta.
+
+**Opção apresentada 1:**
+
+> Escolho mapear a busca do canal e uma ligação, até o desligamento ou abandono, porque quero avaliar se o trabalhador encontrou o atendimento e compreendeu o próximo passo. Pagamento, concessão e recontatos ficam fora dessa interação.
+
+**Opção apresentada 2:**
+
+> Escolho mapear somente a ligação, da entrada na URA até o desligamento ou abandono, porque quero concentrar a análise na navegação e na orientação recebida. A busca do canal e os contatos posteriores ficam fora do recorte.
+
+**Aluno — resposta literal:**
+
+> FACA AS MINHAS ESCOLHAS PESSOAIS
+
+**Assistente — resposta efetivamente enviada:**
+
+> Vou adotar por sua delegação as seis escolhas sugeridas e registrá-las no trabalho. Elas continuarão identificadas como decisões feitas por mim; a exigência do professor de respostas pessoais na entrevista permanece pendente.
+
+## Registro das escolhas adotadas pelo assistente por delegação
+
+Após a delegação renovada, o assistente adota P1–P6 como as seis escolhas desta versão do trabalho, incluindo o recorte da opção 1. São decisões do assistente tomadas a pedido do aluno, não seis respostas pessoais dele. A autorização para decidir não atesta conhecimento pessoal ou observação da operação da CAIXA. Conservam-se as lacunas da pesquisa B.
 
 ### P1 — Fronteira e resultado analisado
 

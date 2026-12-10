@@ -20,11 +20,11 @@ Continuidade do [exercício 2.1](https://github.com/andersonwesney-lgtm/exercici
 
 ## Procedência e limite da entrega
 
-Há também um [guia com seis respostas sugeridas](GUIA_RESPOSTAS_3.1.md), preparado pelo assistente a pedido do aluno. É material de apoio para as escolhas da entrevista, separado do transcript real; não conta como seis respostas já dadas.
+Há também um [guia com seis respostas sugeridas](GUIA_RESPOSTAS_3.1.md). Após o pedido “FACA AS MINHAS ESCOLHAS PESSOAIS”, o assistente adotou as seis escolhas P1–P6 por delegação: recorte de uma ligação com busca do canal, sete etapas condicionais, contatos e evidências perceptíveis, separação de atividades pela visibilidade, suporte com lacunas explícitas e quatro pontos de falha. Elas já correspondem ao blueprint e ao diagrama. Sua adoção pelo assistente não equivale a seis respostas pessoais do aluno.
 
 A pesquisa é documental; não foram simuladas ligações, entrevistas de campo, observação de telas ou acesso a bases internas. As auditorias Gemini receberam o corpus acadêmico e não navegaram independentemente, conforme declaração em cada relatório. Afirmações são classificadas como documentadas, descritas pelo caso, inferidas ou desconhecidas. Exemplos e hipóteses do auditor foram examinados, não automaticamente adotados como fatos.
 
-**A entrevista pessoal exigida pelo professor permanece incompleta.** Após a primeira pergunta, o aluno respondeu “RESPONDA VOCE”. O assistente preparou as decisões e os artefatos por essa delegação, identificando a autoria. Não foram inventadas seis respostas pessoais nem contado o texto gerado como seis rodadas reais. Os demais arquivos estão preparados, mas esta ressalva impede afirmar cumprimento integral do tutorial.
+**A entrevista pessoal exigida pelo professor permanece incompleta.** O aluno delegou as escolhas ao assistente e reiterou essa orientação depois da apresentação do guia. As escolhas e os artefatos estão definidos, com a autoria identificada. Não foram inventadas seis respostas pessoais nem contado o texto gerado como seis rodadas reais. Essa ressalva impede afirmar cumprimento integral do tutorial.
 
 ## Validação
 

@@ -3,6 +3,8 @@
 **Aluno:** Anderson Wesney de Almeida Souza.
 **Elaboração:** OpenAI/Codex, a pedido do aluno, em 09/12/2026.
 
+**Estado:** após o pedido “FACA AS MINHAS ESCOLHAS PESSOAIS”, o assistente adotou estas seis escolhas por delegação. O registro dessa decisão está em [C_grill_transcript.md](C_grill_transcript.md). Os textos abaixo conservam sua identificação como sugestões de redação elaboradas pela IA, sem se tornarem falas pessoais atribuídas ao aluno.
+
 Estas são seis sugestões para leitura, escolha e adaptação pelo aluno. O uso da primeira pessoa indica como uma resposta poderia ser formulada; não significa que o aluno já tenha dito ou aprovado esse texto. Este guia não integra a transcrição de uma entrevista realizada e não substitui as respostas pessoais exigidas pelo tutorial. A entrevista deve ocorrer uma pergunta por vez, ajustando as perguntas seguintes às escolhas feitas.
 
 ## 1. Limite da jornada e resultado analisado
