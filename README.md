@@ -8,7 +8,7 @@ Continuidade do [exercício 2.1](https://github.com/andersonwesney-lgtm/exercici
 
 ## Entregáveis
 
-- [A_meta_prompt.md](A_meta_prompt.md) — meta-prompt de pesquisa para o blueprint.
+- [A_meta_prompt.md](A_meta_prompt.md) — meta-prompt e prompt resultante pronto para iniciar a pesquisa do blueprint.
 - [B_relatorio_assistente_v1.md](B_relatorio_assistente_v1.md) — pesquisa inicial.
 - [B_relatorio_auditoria_v1.md](B_relatorio_auditoria_v1.md) — primeira auditoria Gemini.
 - [B_relatorio_assistente_v2.md](B_relatorio_assistente_v2.md) — correções e defesas de cada achado A1.

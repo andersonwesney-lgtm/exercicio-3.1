@@ -1,8 +1,8 @@
-# A — Meta-prompt para investigar a operação atual do serviço
+# A — Meta-prompt e prompt de pesquisa da operação atual do serviço
 
 **Aluno:** Anderson Wesney de Almeida Souza.
-**Data:** 09/12/2026.
-**Proveniência:** preparado com OpenAI/Codex a pedido do aluno. Este é o pedido de elaboração de um prompt, não o relatório de pesquisa resultante.
+**Data da preparação:** 09/12/2026. **Consolidação do arquivo de entrega:** 10/12/2026.
+**Proveniência:** preparado com OpenAI/Codex a pedido do aluno. As primeiras seções preservam o meta-prompt, isto é, o pedido de elaboração do prompt. A seção final incorpora o prompt de pesquisa produzido nessa etapa e preservado no registro local de preparação. Esse bloco instrui diretamente a investigação e pode ser utilizado para iniciar uma sessão de pesquisa; os relatórios resultantes estão na parte B.
 
 ## Contexto e continuidade
 
@@ -23,3 +23,15 @@ Exija atenção aos pontos de falha, incluindo interpretação da orientação, 
 O prompt deve pedir fontes primárias com instituição, título, link e data, além de normativos aplicáveis à divisão de responsabilidades. Separe comprovação documental atual, descrição do caso acadêmico, inferência funcional e informação ainda desconhecida. Não confunda problemas do serviço digital do MTE com medição da URA. Proíba transformar uma melhoria desejada, como notificação proativa ou protocolo integrado, em estado atual.
 
 Entregue um prompt de pesquisa pronto para uso, que solicite síntese de escopo, inventário das etapas, vínculos entre camadas, pontos de falha, evidências e pendências verificáveis. Esse material será auditado por outro modelo e depois discutido com o aluno em entrevista real. Não produza respostas atribuídas ao aluno nem substitua decisões da entrevista por uma sessão simulada.
+
+## Prompt de pesquisa resultante — pronto para uso
+
+O texto abaixo é o prompt produzido na preparação da pesquisa, incorporado a este arquivo em 10/12/2026 para tornar o encadeamento entre meta-prompt e investigação reproduzível. O meta-prompt acima permanece preservado.
+
+> Investigue a operação do atendimento ao Seguro-Desemprego do trabalhador formal pelo CAIXA Cidadão/URA, da Caixa Econômica Federal, para sustentar um Service Blueprint AS-IS. Comece pela necessidade de informação do trabalhador e termine na orientação compreendida, encaminhamento, demanda aberta ou desistência. Consulte fontes oficiais atuais, a aula 3 e o caso acadêmico disponibilizado pelo curso. Use o mapa do 2.1 apenas como contexto; propostas daquele mapa não são fatos operacionais.
+>
+> Descreva pelo menos cinco etapas na ótica do cidadão e, para cada uma, evidência perceptível, ação do cidadão, frontstage, backstage e suporte. Explique as três linhas divisórias e as relações entre camadas. Identifique pontos de falha com consequências para o cidadão, classificando o nível de evidência. Separe oferta pública confirmada, relato do caso acadêmico, inferência funcional e informação desconhecida. Inclua competências institucionais e limites do atendimento. Não invente arquitetura técnica, fornecedores, identificação, filas, alçadas, tempos, protocolo compartilhado ou transferência automática. Não confunda um sistema eletrônico com IA nem achados dos canais digitais do MTE com prova da operação da URA. Entregue relatório substantivo com fontes e pendências que possam ser auditadas; não faça entrevista fictícia nem decida o blueprint final pelo aluno.
+
+### Especificação de saída para reprodução da pesquisa
+
+Ao executar o prompt, organize a resposta em escopo, método, etapas, cinco camadas, três linhas, falhas, competências e normativos aplicáveis, fontes e pendências. Para fontes e normativos, informe instituição, título, link e data de consulta, diferenciando regra pública de procedimento interno não confirmado. Apresente entradas, saídas e relações condicionais das etapas. Essa especificação explicita os requisitos do meta-prompt para quem reutilizar o bloco de pesquisa, sem alterar retroativamente os relatórios e auditorias já produzidos.
