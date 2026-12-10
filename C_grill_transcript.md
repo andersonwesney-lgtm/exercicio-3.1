@@ -1,10 +1,136 @@
-# C — Registro da entrevista e da delegação
+# C — Transcript da entrevista pessoal e histórico de preparação
 
-**Aluno:** Anderson Wesney de Almeida Souza. **Assistente:** OpenAI/Codex. **Data:** 09/12/2026.
+**Aluno:** Anderson Wesney de Almeida Souza. **Assistente:** OpenAI/Codex. **Início:** 09/12/2026. **Atualização:** 10/12/2026.
 
-**Estado da exigência de entrevista:** não foram realizadas seis rodadas com respostas substantivas do aluno. As duas perguntas sobre o recorte receberam delegações explícitas. O registro abaixo preserva essas ocorrências. A seção posterior contém decisões do assistente; não é uma entrevista adicional nem deve ser contada como respostas do aluno.
+**Estado da entrevista:** seis rodadas com perguntas e respostas substantivas do aluno foram concluídas. As respostas recebidas em 10/12/2026 estão preservadas literalmente, com decisões D1–D6 extraídas delas. As delegações iniciais e as propostas P1–P6 permanecem no histórico de preparação e não são contadas como rodadas pessoais. A entrevista é conceitual, não uma observação de campo da operação da CAIXA.
 
-Contexto utilizado: [B_relatorio_assistente_v3.md](B_relatorio_assistente_v3.md). O roteiro segue os eixos da metodologia de Service Blueprint e da skill `grilling`; a instrução posterior do aluno delegou as respostas ao assistente. Isso permite preparar os artefatos, mas não satisfaz a participação pessoal exigida no passo C.4 do tutorial.
+Contexto utilizado: [B_relatorio_assistente_v3.md](B_relatorio_assistente_v3.md). O roteiro segue os eixos da metodologia de Service Blueprint e da skill `grilling`, uma pergunta por vez. As respostas reais fundamentam o recorte, o ramo humano condicional, a linha de visibilidade, o tratamento do suporte e a prioridade do FP3 no blueprint e no diagrama consolidados.
+
+## Entrevista pessoal retomada — respostas efetivas do aluno
+
+**Pedido literal do aluno:**
+
+> FACA A ENTREVISTA PESSOAL
+
+### Rodada 1 de 6 — Sucesso do atendimento e compreensão
+
+**Assistente — mensagem enviada:**
+
+> Vamos fazer **uma pergunta por vez**.
+>
+> **Pergunta 1 de 6:** o trabalhador recebe uma informação correta, mas desliga sem entender o próximo passo ou qual canal procurar. Você considera esse atendimento bem-sucedido? Por quê?
+>
+> Minha recomendação é considerar que houve uma falha de orientação, pois a informação precisa permitir que a pessoa saiba como prosseguir.
+>
+> **Responda com sua escolha e uma justificativa breve.**
+
+**Aluno — resposta literal recebida em 10/12/2026:**
+
+> houve uma falha de orientação o individuo precisa saber como prosseguir
+
+**Decisão D1 extraída da resposta:** o aluno considera que a falta de compreensão de como prosseguir constitui falha de orientação, mesmo quando a informação recebida é correta. Essa decisão fundamenta o critério de compreensão e o ponto FP3. Não representa uma medição da frequência dessa falha no serviço.
+
+### Rodada 2 de 6 — Fronteira da jornada
+
+**Assistente — mensagem enviada:**
+
+> **Pergunta 2 de 6:** devemos analisar desde a busca pelo canal da CAIXA até o fim da ligação, ou somente a ligação?
+>
+> Recomendo incluir a busca pelo canal, pois encontrar o atendimento adequado também faz parte da experiência do trabalhador.
+>
+> **Qual opção você escolhe e por quê?**
+
+**Aluno — resposta literal recebida em 10/12/2026:**
+
+> Escolho analisar desde a busca pelo canal até o fim da ligação, porque encontrar o atendimento adequado também faz parte da experiência do trabalhador.
+
+**Decisão D2 extraída da resposta:** o aluno escolhe iniciar o mapa na busca pelo canal e encerrá-lo no fim da ligação. A justificativa é incluir a experiência de encontrar o atendimento adequado. Essa decisão fundamenta E1 e o limite final em E7; contatos posteriores ficam fora da interação mapeada.
+
+### Rodada 3 de 6 — Atendimento humano como caminho condicional
+
+**Assistente — mensagem enviada:**
+
+> Para esse recorte, proponho sete etapas: localizar o canal, navegar na URA, fornecer dados quando solicitados, ouvir a informação, solicitar e aguardar atendimento humano, conversar com o atendente e encerrar.
+>
+> **Pergunta 3 de 6:** o atendimento humano deve aparecer como etapa obrigatória ou como caminho condicional?
+>
+> Recomendo um caminho condicional, pois a informação eletrônica pode esclarecer a dúvida, e a transferência não está comprovada para toda ligação.
+>
+> **Qual opção você escolhe e por quê?**
+
+**Aluno — resposta literal recebida em 10/12/2026:**
+
+> Escolho o atendimento humano como caminho condicional, porque a informação eletrônica pode esclarecer a dúvida e a transferência não está comprovada para toda ligação.
+
+**Decisão D3 extraída da resposta:** o aluno escolhe representar o atendimento humano como caminho condicional. A informação eletrônica pode ser suficiente, e a pesquisa não comprova transferência em todas as ligações. A decisão fundamenta o ramo E4 → E5 → E6 e a alternativa E4 → E7, sem transformar o fluxo descrito no caso acadêmico em uma sequência obrigatória universal. As sete etapas foram apresentadas no contexto da pergunta; a resposta pessoal trata especificamente da condição do ramo humano.
+
+### Rodada 4 de 6 — Linha de visibilidade e atividades do atendente
+
+**Assistente — mensagem enviada:**
+
+> **Pergunta 4 de 6:** imagine que o atendente conversa com o trabalhador e consulta informações numa tela que o trabalhador não vê. Você colocaria essas atividades na mesma camada do mapa ou as separaria?
+>
+> Recomendo separar: a conversa fica no **frontstage** (contato percebido), e a consulta interna no **backstage** (bastidor). A linha de visibilidade separa as atividades, mesmo quando realizadas pela mesma pessoa.
+>
+> **Qual opção você escolhe e por quê?**
+
+**Aluno — resposta literal recebida em 10/12/2026:**
+
+> Escolho separar: a conversa fica no frontstage e a consulta interna no backstage, porque o trabalhador percebe a conversa, mas não vê a consulta, mesmo sendo realizadas pelo mesmo atendente.
+
+**Decisão D4 extraída da resposta:** o aluno classifica as atividades pelo que o trabalhador percebe: conversa no frontstage e consulta interna no backstage. O mesmo atendente pode executar atividades nas duas camadas, separadas pela linha de visibilidade. A pergunta usa uma situação hipotética para discutir a classificação; a resposta não constitui observação de uma tela real da CAIXA nem identifica sistema ou base de dados.
+
+### Rodada 5 de 6 — Suporte e limites da evidência
+
+**Assistente — mensagem enviada:**
+
+> **Pergunta 5 de 6:** como você representaria os sistemas de apoio à consulta quando a pesquisa não identifica qual base de dados é utilizada?
+>
+> Recomendo registrar **“sistemas e informações de apoio — base específica não confirmada”** na camada de suporte. A ação de consultar fica no backstage; os recursos que permitem essa consulta ficam no suporte, separados pela linha de interação interna.
+>
+> **Como você escolheria representar isso e por quê?**
+
+**Aluno — resposta literal recebida em 10/12/2026:**
+
+> Escolho registrar “sistemas e informações de apoio — base específica não confirmada” na camada de suporte, porque a pesquisa não identifica a base utilizada e não devemos apresentar uma suposição como fato.
+
+**Decisão D5 extraída da resposta:** o aluno escolhe descrever a função do suporte e manter a base específica como não confirmada. A justificativa é respeitar o limite da pesquisa, sem transformar suposição em fato. Essa decisão fundamenta a representação funcional dos sistemas e informações de apoio, separados da atividade de consulta pela linha de interação interna.
+
+### Rodada 6 de 6 — Prioridade entre os pontos de falha
+
+**Assistente — mensagem enviada:**
+
+> **Pergunta 6 de 6:** qual destes pontos de falha você destacaria como principal no mapa, e por quê?
+>
+> - **FP1:** opção ou mensagem não compreendida.
+> - **FP2:** informação indisponível ou não localizada.
+> - **FP3:** orientação sem compreensão do próximo passo.
+> - **FP4:** espera e abandono no atendimento humano.
+>
+> Recomendo **FP3**, pois está diretamente ligado ao objetivo que você escolheu: permitir que o trabalhador saiba como prosseguir e qual canal procurar.
+
+**Aluno — resposta literal recebida em 10/12/2026:**
+
+> Escolho FP3 como principal, porque o trabalhador precisa compreender o próximo passo e saber qual canal procurar para conseguir prosseguir.
+
+**Decisão D6 extraída da resposta:** o aluno prioriza FP3 porque a orientação precisa permitir a compreensão do próximo passo e do canal responsável. FP1, FP2 e FP4 continuam como falhas documentais/riscos relacionados, mas não têm a mesma prioridade analítica neste recorte. Essa escolha não é uma afirmação de que FP3 seja estatisticamente mais frequente.
+
+## Consolidação das decisões pessoais
+
+| Rodada / decisão | Escolha efetivamente expressa pelo aluno | Aplicação ao artefato |
+|---|---|---|
+| 1 / D1 | Não saber como prosseguir caracteriza falha de orientação. | Critério de compreensão; distinção entre informação correta e resultado útil. |
+| 2 / D2 | Analisar desde a busca pelo canal até o fim da ligação. | Fronteira E1–E7; contatos posteriores fora da chamada mapeada. |
+| 3 / D3 | Atendimento humano como caminho condicional. | Ramo E4–E5–E6, com alternativa E4–E7. |
+| 4 / D4 | Conversa no frontstage; consulta não percebida no backstage. | Linha de visibilidade e atividades do mesmo atendente em duas camadas. |
+| 5 / D5 | Descrever o suporte funcional e marcar a base específica como não confirmada. | Suporte e limite da evidência; nenhuma base nominal inventada. |
+| 6 / D6 | Destacar FP3 como principal. | Prioridade visual e analítica da compreensão do próximo passo/canal. |
+
+As sete etapas foram apresentadas na rodada 3. Os atores, as evidências perceptíveis e as atividades de apoio constavam da pesquisa e das propostas preparatórias P1–P6, preservadas no histórico abaixo. A organização detalhada das células é uma elaboração do assistente baseada nesse corpus e nas decisões D1–D6; não é apresentada como fala literal adicional do aluno. O mapa não declara menus, telas, bases ou integrações desconhecidas como fatos verificados.
+
+## Histórico de preparação anterior à entrevista pessoal
+
+O conteúdo abaixo documenta a etapa anterior às seis respostas pessoais. Declarações de pendência nesta seção descrevem aquele momento e não o estado atual da entrega. As falas anteriores são preservadas; P1–P6 são a preparação do assistente, não respostas adicionais do aluno.
 
 ## Interação real — transcrição integral da pergunta e resposta
 

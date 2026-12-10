@@ -3,7 +3,7 @@
 **Aluno:** Anderson Wesney de Almeida Souza.
 **Elaboração:** OpenAI/Codex, a pedido do aluno, em 09/12/2026.
 
-**Estado:** após o pedido “FACA AS MINHAS ESCOLHAS PESSOAIS”, o assistente adotou estas seis escolhas por delegação. O registro dessa decisão está em [C_grill_transcript.md](C_grill_transcript.md). Os textos abaixo conservam sua identificação como sugestões de redação elaboradas pela IA, sem se tornarem falas pessoais atribuídas ao aluno.
+**Estado:** material preparatório de 09/12/2026. Posteriormente, o aluno respondeu às seis perguntas da entrevista, concluída em 10/12/2026. As respostas reais e as decisões D1–D6 estão em [C_grill_transcript.md](C_grill_transcript.md). Os textos abaixo conservam sua identificação como sugestões anteriores elaboradas pela IA; não substituem as falas pessoais efetivamente recebidas.
 
 Estas são seis sugestões para leitura, escolha e adaptação pelo aluno. O uso da primeira pessoa indica como uma resposta poderia ser formulada; não significa que o aluno já tenha dito ou aprovado esse texto. Este guia não integra a transcrição de uma entrevista realizada e não substitui as respostas pessoais exigidas pelo tutorial. A entrevista deve ocorrer uma pergunta por vez, ajustando as perguntas seguintes às escolhas feitas.
 
@@ -57,4 +57,4 @@ Estas são seis sugestões para leitura, escolha e adaptação pelo aluno. O uso
 
 ## Como isso se relaciona à entrega
 
-O [blueprint](C_blueprint_asis.md) e o [diagrama](D_diagrama_asis.md) já refletem essas propostas do assistente. Quando o aluno responder à entrevista, suas escolhas e justificativas deverão ser registradas literalmente em [C_grill_transcript.md](C_grill_transcript.md). Se houver diferenças, os artefatos deverão ser ajustados às decisões efetivamente tomadas. O guia não acrescenta rodadas realizadas ao transcript e não modifica, por si só, a nota registrada.
+O [blueprint](C_blueprint_asis.md) e o [diagrama](D_diagrama_asis.md) foram consolidados após as seis respostas reais do aluno. O registro literal está em [C_grill_transcript.md](C_grill_transcript.md). Este guia preserva a preparação anterior, não acrescenta rodadas ao transcript e não substitui as decisões pessoais usadas na versão final.

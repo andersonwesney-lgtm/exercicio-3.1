@@ -2,7 +2,7 @@
 
 **Aluno:** Anderson Wesney de Almeida Souza.
 **Serviço:** atendimento ao Seguro-Desemprego pelo CAIXA Cidadão/URA.
-**Data de elaboração:** 09/12/2026.
+**Pesquisa inicial:** 09/12/2026. **Consolidação após a entrevista:** 10/12/2026.
 
 Continuidade do [exercício 2.1](https://github.com/andersonwesney-lgtm/exercicio-2.1), com foco na jornada, contato, bastidores e suporte. A pesquisa e as revisões foram elaboradas por OpenAI/Codex; as duas auditorias foram executadas de fato no Gemini, família Google distinta. O modelo que produziu as respostas foi `gemini-3-flash-preview`, após falha do modelo inicialmente tentado pelo CLI. As respostas de auditoria estão preservadas integralmente.
 
@@ -14,17 +14,17 @@ Continuidade do [exercício 2.1](https://github.com/andersonwesney-lgtm/exercici
 - [B_relatorio_assistente_v2.md](B_relatorio_assistente_v2.md) — correções e defesas de cada achado A1.
 - [B_relatorio_auditoria_v2.md](B_relatorio_auditoria_v2.md) — segunda auditoria Gemini.
 - [B_relatorio_assistente_v3.md](B_relatorio_assistente_v3.md) — versão final com deltas vinculados aos achados A2.
-- [C_grill_transcript.md](C_grill_transcript.md) — interação real e registro separado das decisões delegadas.
+- [C_grill_transcript.md](C_grill_transcript.md) — seis rodadas pessoais completas, respostas literais e histórico separado de preparação.
 - [C_blueprint_asis.md](C_blueprint_asis.md) — cinco camadas, três linhas, sete etapas e quatro pontos de falha.
 - [D_diagrama_asis.md](D_diagrama_asis.md) — relações entre jornada, interfaces, bastidores e suporte.
 
 ## Procedência e limite da entrega
 
-Há também um [guia com seis respostas sugeridas](GUIA_RESPOSTAS_3.1.md). Após o pedido “FACA AS MINHAS ESCOLHAS PESSOAIS”, o assistente adotou as seis escolhas P1–P6 por delegação: recorte de uma ligação com busca do canal, sete etapas condicionais, contatos e evidências perceptíveis, separação de atividades pela visibilidade, suporte com lacunas explícitas e quatro pontos de falha. Elas já correspondem ao blueprint e ao diagrama. Sua adoção pelo assistente não equivale a seis respostas pessoais do aluno.
+O [guia com respostas sugeridas](GUIA_RESPOSTAS_3.1.md) e as propostas P1–P6 preservam a preparação inicial feita pelo assistente. Depois dessa fase, o aluno participou de seis rodadas reais, uma pergunta por vez. O transcript distingue as sugestões anteriores das respostas pessoais D1–D6; somente estas últimas constituem a entrevista concluída.
 
 A pesquisa é documental; não foram simuladas ligações, entrevistas de campo, observação de telas ou acesso a bases internas. As auditorias Gemini receberam o corpus acadêmico e não navegaram independentemente, conforme declaração em cada relatório. Afirmações são classificadas como documentadas, descritas pelo caso, inferidas ou desconhecidas. Exemplos e hipóteses do auditor foram examinados, não automaticamente adotados como fatos.
 
-**A entrevista pessoal exigida pelo professor permanece incompleta.** O aluno delegou as escolhas ao assistente e reiterou essa orientação depois da apresentação do guia. As escolhas e os artefatos estão definidos, com a autoria identificada. Não foram inventadas seis respostas pessoais nem contado o texto gerado como seis rodadas reais. Essa ressalva impede afirmar cumprimento integral do tutorial.
+**A entrevista pessoal foi concluída: seis respostas substantivas registradas em 10/12/2026.** O aluno definiu a compreensão de como prosseguir como critério, escolheu o recorte da busca do canal ao fim da ligação, adotou o atendimento humano condicional, separou conversa e consulta interna pela visibilidade, manteve a base específica como não confirmada e priorizou FP3. O blueprint e o diagrama foram consolidados com essas decisões. FP3 aparece em destaque; a escolha não é apresentada como medição de frequência da falha.
 
 ## Validação
 
