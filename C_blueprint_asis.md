@@ -2,7 +2,7 @@
 
 **Aluno:** Anderson Wesney de Almeida Souza. **Canal:** CAIXA Cidadão/URA. **Versão consolidada:** 10/12/2026.
 
-**Autoria das decisões desta versão:** seis respostas pessoais do aluno, registradas literalmente em [C_grill_transcript.md](C_grill_transcript.md), fundamentam D1–D6. O assistente organizou a matriz a partir dessas decisões, da pesquisa e das propostas preparatórias P1–P6, que permanecem identificadas no histórico. Este artefato não declara aprovação institucional nem observação de campo.
+**Autoria das decisões desta versão:** seis respostas pessoais do aluno, registradas literalmente em [C_grill_transcript.md](C_grill_transcript.md), fundamentam D1–D6. O assistente organizou a matriz a partir dessas decisões e da pesquisa. O elenco do mapa se limita ao trabalhador, à interface do canal e ao atendente discutidos nas rodadas 1–4. Os recursos de suporte são funções, conforme D5, e não atores institucionais adicionais. Este artefato não declara aprovação institucional nem observação de campo.
 
 ## Unidade de análise e legenda
 
@@ -28,11 +28,20 @@ E3 depende do fluxo. E5–E6 são ramo condicional descrito no caso: E4 pode con
 
 ## Atribuição e dependências
 
+| Ator ou interface presente na matriz | Onde aparece na entrevista efetiva | Relação representada |
+|---|---|---|
+| Trabalhador requerente | Rodadas 1, 2, 4 e 6: experiência, percepção e compreensão do trabalhador. | Busca o canal, interage, recebe orientação e encerra a ligação. |
+| Informação pública do canal CAIXA | Rodada 2: busca pelo canal da CAIXA até o fim da ligação. | É o conteúdo/interface pelo qual o trabalhador localiza o atendimento; não é um ator separado. |
+| URA CAIXA Cidadão | Contexto da pergunta 3: navegar na URA e ouvir informação eletrônica. | Recebe escolhas e dados quando solicitados e apresenta informação. |
+| Atendente CAIXA Cidadão | Rodadas 3 e 4: atendimento humano condicional, conversa e consulta interna pelo mesmo atendente. | Orienta o trabalhador e consulta informações para fundamentar a resposta. |
+
+CAIXA Cidadão é a identificação do serviço pesquisado; não acrescenta um ator diferente do canal CAIXA/URA e do atendente mencionados nas perguntas. As funções de manutenção, tratamento de seleção e suporte não pressupõem unidades organizacionais específicas.
+
 O mesmo Atendente CAIXA Cidadão atua acima da linha de visibilidade quando conversa e abaixo quando consulta informação não compartilhada com o trabalhador. Essa separação foi escolhida pelo aluno com base no que o trabalhador percebe (D4). Uma tecnologia também pode estar no frontstage, como a URA. A ação de consultar é backstage; os recursos que a permitem são suporte, separados pela linha de interação interna. A base específica permanece não confirmada, conforme D5. A linha de interação separa as ações do trabalhador das respostas percebidas da interface ou do atendente, seguindo o contexto metodológico P3.
 
-Gestão do canal CAIXA, Supervisão do atendimento e Equipe técnica/fornecedor do canal são papéis funcionais de contexto, com responsabilidade efetiva não confirmada. Não foram atribuídos nominalmente a células internas como fato observado. O núcleo de oito atores do mapa 2.1 permanece prioridade de análise, não elenco obrigatório de cada chamada. Representação de trabalhadores participa da escuta proposta fora do AS-IS. MTE/Rede SINE, SAC CAIXA e Ouvidoria CAIXA são destinos/contexto conforme competência, e não retaguarda acionada automaticamente pela URA. Não se desenha ligação técnica direta com Dataprev sem evidência (P3/P5).
+A matriz descreve as atividades internas funcionalmente, sem nomear responsáveis ou organizações não discutidos na entrevista. O mapa de atores do exercício 2.1 permanece preservado naquele trabalho; seu elenco mais amplo não é transferido automaticamente para este blueprint de uma ligação. O destino institucional de um eventual novo contato fica fora da fronteira escolhida em D2, sem supor integração de dados, transferência ou continuidade de histórico.
 
-O caso cita códigos B1/B5/B6, mas não foram observadas telas ou registros. Esses códigos não se tornam evidência perceptível pelo trabalhador. A relação entre o conteúdo público de E1 e o conteúdo utilizado em E6 permanece **?**, assim como confirmação de seleção, autenticação e regras atuais de espera. Os achados A2-02 e A2-03 foram incorporados como perguntas operacionais abertas (P4/P5).
+A situação hipotética da rodada 4 não comprova uma tela específica ou código exibido no atendimento real. A relação entre o conteúdo público de E1 e o conteúdo utilizado em E6 permanece **?**, assim como confirmação de seleção, autenticação e regras atuais de espera. São lacunas documentais mantidas em conformidade com D5: descrever o apoio necessário sem transformar suposição em fato.
 
 ## Falhas, consequências e limites de medição
 
@@ -53,4 +62,4 @@ Recontato, deslocamento e procura de outro canal são consequências externas po
 | D5 — rodada 5 | Sistemas e informações de apoio descritos pela função; base específica não confirmada. |
 | D6 — rodada 6 | FP3 como ponto de falha principal, sem descartar FP1, FP2 e FP4. |
 
-P1–P6 preservam a origem documental dos atores, evidências, funções e hipóteses. D1–D6 identificam as decisões pessoais efetivamente expressas durante as seis rodadas. A montagem detalhada da matriz foi feita pelo assistente a partir das duas fontes, sem atribuir ao aluno frases que ele não disse.
+D1–D6 identificam as decisões pessoais efetivamente expressas durante as seis rodadas. As sete etapas e os quatro pontos de falha aparecem nas perguntas 3 e 6; a tabela de atores acima indica a referência de cada participante/interface às rodadas efetivas. O detalhamento documental e a montagem da matriz foram feitos pelo assistente, sem atribuir ao aluno frases que ele não disse. O histórico P1–P6 permanece como preparação anterior, não como fonte de novos atores no blueprint final.

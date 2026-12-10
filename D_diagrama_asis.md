@@ -2,7 +2,7 @@
 
 **Aluno:** Anderson Wesney de Almeida Souza. **Serviço:** Seguro-Desemprego pelo CAIXA Cidadão/URA.
 
-Consolidado em 10/12/2026 a partir da [matriz C](C_blueprint_asis.md), das seis decisões pessoais D1–D6 e do contexto preparatório P1–P6 preservado em [C_grill_transcript.md](C_grill_transcript.md). Setas entre etapas representam percurso conceitual; setas pontilhadas representam interações/dependências classificadas. Não significam API, compartilhamento de histórico ou transferência automática comprovada.
+Consolidado em 10/12/2026 a partir da [matriz C](C_blueprint_asis.md) e das seis decisões pessoais D1–D6 de [C_grill_transcript.md](C_grill_transcript.md). Os participantes/interfaces são o Trabalhador requerente, a informação pública do canal CAIXA, a URA CAIXA Cidadão e o Atendente CAIXA Cidadão, relacionados abaixo. Os demais nós representam etapas, funções de bastidor, recursos ou falhas. Setas entre etapas representam percurso conceitual; setas pontilhadas representam interações/dependências classificadas. Não significam API, compartilhamento de histórico ou transferência automática comprovada.
 
 ```mermaid
 flowchart TB
@@ -72,10 +72,22 @@ flowchart TB
 
 **Evidências perceptíveis:** E1 tem número e informação publicada; E2 tem opções sonoras descritas no caso; E3 tem pedido de dados; E4 tem mensagem; E5 tem indicação de espera/transferência descrita, sem mensagem exata confirmada; E6 tem voz/orientação; E7 tem orientação retida ou dúvida aberta. Essa camada está detalhada na matriz C para não confundir meios internos com o que a pessoa percebe.
 
-**D/C/I/?** conservam o significado da pesquisa e do blueprint. Os nomes de etapas, interfaces, atividades, suportes e falhas derivam do contexto P1–P6. As decisões pessoais D1–D6 fundamentam o critério de compreensão, a fronteira da jornada, o ramo humano condicional, a separação pela visibilidade, a base não confirmada e o destaque de FP3. A seta E2→E4 representa o caráter condicional de E3; sua rota operacional exata não foi documentada. O ramo E4→E5→E6 é do caso acadêmico e foi escolhido como condicional em D3, sem assegurar transbordo atual universal.
+**D/C/I/?** conservam o significado da pesquisa e do blueprint. As etapas foram apresentadas na pergunta 3; os pontos de falha, na pergunta 6. Os participantes e interfaces são rastreados às rodadas efetivas na tabela de atores da matriz C. As decisões pessoais D1–D6 fundamentam o critério de compreensão, a fronteira da jornada, o ramo humano condicional, a separação pela visibilidade, a base não confirmada e o destaque de FP3. Os recursos e atividades de apoio são a descrição funcional que D5 permite, sem nomear sistemas ou organizações não confirmados. A seta E2→E4 representa o caráter condicional de E3; sua rota operacional exata não foi documentada. O ramo E4→E5→E6 é do caso acadêmico e foi escolhido como condicional em D3, sem assegurar transbordo atual universal.
 
 **FP3 é a prioridade escolhida na rodada 6.** Seu destaque visual e as relações com E4, E6 e E7 representam a necessidade de compreender o próximo passo e o canal responsável. Isso não significa que sua frequência tenha sido medida ou que seja maior que a dos outros pontos de falha.
 
-A chamada termina em E7, inclusive quando abandonada. EXT é uma consequência externa, não oitava etapa da mesma interação. MTE/Rede SINE, SAC CAIXA e Ouvidoria CAIXA podem ser contexto de destino conforme a competência; não há seta direta de integração interna com esses órgãos. Omitir do fluxo uma organização de governança não elimina seu papel no mapa de atores do 2.1.
+A chamada termina em E7, inclusive quando abandonada. EXT é uma consequência externa, não oitava etapa da mesma interação. O diagrama não desenvolve uma segunda jornada em outra instituição, pois isso ultrapassaria o limite escolhido em D2. O contexto institucional mais amplo permanece no mapa de atores do exercício 2.1.
+
+## Relações dos participantes e interfaces
+
+| Origem → destino | Relação e referência no desenho |
+|---|---|
+| Trabalhador (E1) → informação pública da CAIXA (SITE) | Consulta a informação para localizar o canal; SITE depende da manutenção PUB e dos meios CONT. |
+| Trabalhador (E2/E3) → URA | Escolhe opções e fornece dados quando solicitados; a interface depende do tratamento ROT e da consulta CONS. |
+| URA → trabalhador (E4) | Apresenta a informação inicial; E4 pode terminar em E7 ou seguir pelo ramo humano condicional. |
+| Trabalhador (E6) ↔ Atendente CAIXA Cidadão (HUM) | Explica a dúvida e recebe orientação; as duas setas explicitam as direções da conversa. |
+| Atendente (HUM) → consulta interna (CONS) | Consulta informação abaixo da linha de visibilidade; CONS depende dos recursos funcionais DADOS/GUIA, cuja base específica é desconhecida. |
+
+Todos os participantes/interfaces do recorte têm relações explícitas; funções de suporte estão ligadas às atividades que sustentam. O destaque de FP3 se conecta às etapas em que a orientação pode não resultar em compreensão.
 
 Nenhuma duração, frequência, base de dados nominal ou mecanismo de autenticação foi inventado. O diagrama registra o AS-IS reconstruído documentalmente e suas incertezas, sem inserir como práticas correntes as melhorias propostas no exercício anterior.
