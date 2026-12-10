@@ -2,7 +2,7 @@
 
 **Aluno:** Anderson Wesney de Almeida Souza. **Canal:** CAIXA Cidadão/URA. **Versão consolidada:** 10/12/2026.
 
-**Autoria das decisões desta versão:** seis respostas pessoais do aluno, registradas literalmente em [C_grill_transcript.md](C_grill_transcript.md), fundamentam D1–D6. O assistente organizou a matriz a partir dessas decisões e da pesquisa. O elenco do mapa se limita ao trabalhador, à interface do canal e ao atendente discutidos nas rodadas 1–4. Os recursos de suporte são funções, conforme D5, e não atores institucionais adicionais. Este artefato não declara aprovação institucional nem observação de campo.
+**Autoria das decisões desta versão:** seis respostas pessoais e uma complementar, registradas literalmente em [C_grill_transcript.md](C_grill_transcript.md), fundamentam D1–D7. O assistente organizou a matriz a partir dessas decisões e da pesquisa. O elenco do mapa se limita aos quatro participantes/interfaces nomeados pelo aluno na resposta complementar: Trabalhador requerente, informação pública do canal CAIXA, URA CAIXA Cidadão e Atendente CAIXA Cidadão. Os recursos de suporte são funções, conforme D5, e não atores institucionais adicionais. Este artefato não declara aprovação institucional nem observação de campo.
 
 ## Unidade de análise e legenda
 
@@ -17,7 +17,7 @@ Busca do canal e uma interação telefônica, até desligamento/abandono. O trab
 | **Evidências físicas/perceptíveis** | Número e descrição do canal [D]. | Opções em áudio [C]; confirmação da seleção ?. | Pedido de dados e retorno percebido [C]; texto exato ?. | Mensagem informativa [C]. | Indicação de transferência/espera descrita no caso [C]; mensagem e duração atuais ?. | Voz e orientação do atendente [D/C]. | Orientação retida e indicação de destino, se houver [C]; protocolo ?. |
 | **Ações do cidadão — Trabalhador requerente** | Buscar canal para a dúvida. | Ligar e escolher caminho. | Informar dados solicitados, se aplicável. | Ouvir e tentar compreender a resposta. | Solicitar ajuda humana e aguardar, quando disponível. | Explicar a dúvida e tentar compreender o próximo passo. | Encerrar a ligação, ou abandoná-la; sair com orientação ou demanda aberta. |
 | **— Linha de Interação —** | Ação ↔ informação pública | Ação ↔ URA | Ação ↔ interface | Ação ↔ mensagem | Ação ↔ contato de espera | Ação ↔ atendente | Ação ↔ encerramento |
-| **Frontstage — contato percebido** | Informação pública da CAIXA apresenta o canal [D]. | URA CAIXA Cidadão apresenta opções [C]. | URA solicita identificação no fluxo do caso [C]. | URA apresenta informação [D/C]. | Interface mantém o caminho de transferência descrito [C]; não garantido em toda chamada. | Atendente CAIXA Cidadão conversa e orienta [D/C]. | Encerramento/indicação de destino, conforme a demanda [C]. |
+| **Frontstage — contato percebido** | Informação pública do canal CAIXA orienta o acesso [D; D7]. | URA CAIXA Cidadão apresenta e recebe opções [C; D7]. | URA solicita identificação no fluxo do caso [C]. | URA apresenta informação [D/C; D7]. | Interface mantém o caminho de transferência descrito [C]; não garantido em toda chamada. | Atendente CAIXA Cidadão conversa e orienta quando acionado [D/C; D7]. | Encerramento/indicação de destino, conforme a demanda [C]. |
 | **— Linha de Visibilidade —** | Publicação ↔ manutenção | Menu ↔ tratamento | Pedido ↔ localização | Mensagem ↔ obtenção | Espera ↔ encaminhamento | Conversa ↔ consulta interna | Orientação ↔ fundamento |
 | **Backstage — atividades não percebidas** | Manter publicação [I]; unidade responsável ?. | Tratar seleção/direcionar contato [I]. | Localizar informação pertinente [I]. | Obter/preparar informação para resposta [I]. | Encaminhar solicitação e disponibilizar atendimento [I]. | Atendente consulta informação operacional [C]; tela e alçada ?. | Verificação que fundamenta orientação final [I]; registro de encerramento ?. |
 | **— Linha de Interação Interna —** | Atividade ↔ meios de publicação | Tratamento ↔ plataforma | Localização ↔ mecanismo/dados | Preparação ↔ conteúdo/dados | Encaminhamento ↔ capacidade | Consulta ↔ sistemas/conteúdo | Verificação ↔ informação de canais |
@@ -30,12 +30,12 @@ E3 depende do fluxo. E5–E6 são ramo condicional descrito no caso: E4 pode con
 
 | Ator ou interface presente na matriz | Onde aparece na entrevista efetiva | Relação representada |
 |---|---|---|
-| Trabalhador requerente | Rodadas 1, 2, 4 e 6: experiência, percepção e compreensão do trabalhador. | Busca o canal, interage, recebe orientação e encerra a ligação. |
-| Informação pública do canal CAIXA | Rodada 2: busca pelo canal da CAIXA até o fim da ligação. | É o conteúdo/interface pelo qual o trabalhador localiza o atendimento; não é um ator separado. |
-| URA CAIXA Cidadão | Contexto da pergunta 3: navegar na URA e ouvir informação eletrônica. | Recebe escolhas e dados quando solicitados e apresenta informação. |
-| Atendente CAIXA Cidadão | Rodadas 3 e 4: atendimento humano condicional, conversa e consulta interna pelo mesmo atendente. | Orienta o trabalhador e consulta informações para fundamentar a resposta. |
+| Trabalhador requerente | Resposta complementar 7: “Trabalhador requerente busca o canal e apresenta a dúvida”. Também discutido nas rodadas 1, 2, 4 e 6. | Busca o canal e apresenta a dúvida; recebe orientação e encerra a ligação no recorte de D2. |
+| Informação pública do canal CAIXA | Resposta complementar 7: “informação pública do canal CAIXA orienta o acesso”. | É o conteúdo/interface que orienta o acesso, sem representar uma organização adicional. |
+| URA CAIXA Cidadão | Resposta complementar 7: “URA CAIXA Cidadão recebe opções e informa”. | Recebe opções e apresenta informações eletrônicas; dados quando solicitados no fluxo documental. |
+| Atendente CAIXA Cidadão | Resposta complementar 7: “Atendente CAIXA Cidadão conversa e consulta dados quando acionado”. Rodada 4 separa essas atividades pela visibilidade. | Conversa e consulta dados no ramo humano condicional, conforme D3/D4/D7. |
 
-CAIXA Cidadão é a identificação do serviço pesquisado; não acrescenta um ator diferente do canal CAIXA/URA e do atendente mencionados nas perguntas. As funções de manutenção, tratamento de seleção e suporte não pressupõem unidades organizacionais específicas.
+Os quatro nomes e funções acima foram expressos na resposta pessoal D7. As funções de manutenção, tratamento de seleção e suporte não pressupõem unidades organizacionais específicas. A informação pública do canal é uma interface de acesso, não uma pessoa ou órgão distinto.
 
 O mesmo Atendente CAIXA Cidadão atua acima da linha de visibilidade quando conversa e abaixo quando consulta informação não compartilhada com o trabalhador. Essa separação foi escolhida pelo aluno com base no que o trabalhador percebe (D4). Uma tecnologia também pode estar no frontstage, como a URA. A ação de consultar é backstage; os recursos que a permitem são suporte, separados pela linha de interação interna. A base específica permanece não confirmada, conforme D5. A linha de interação separa as ações do trabalhador das respostas percebidas da interface ou do atendente, seguindo o contexto metodológico P3.
 
@@ -61,5 +61,6 @@ Recontato, deslocamento e procura de outro canal são consequências externas po
 | D4 — rodada 4 | Conversa no frontstage e consulta não percebida no backstage. |
 | D5 — rodada 5 | Sistemas e informações de apoio descritos pela função; base específica não confirmada. |
 | D6 — rodada 6 | FP3 como ponto de falha principal, sem descartar FP1, FP2 e FP4. |
+| D7 — rodada complementar | Quatro participantes/interfaces nomeados e com funções atribuídas pessoalmente pelo aluno. |
 
-D1–D6 identificam as decisões pessoais efetivamente expressas durante as seis rodadas. As sete etapas e os quatro pontos de falha aparecem nas perguntas 3 e 6; a tabela de atores acima indica a referência de cada participante/interface às rodadas efetivas. O detalhamento documental e a montagem da matriz foram feitos pelo assistente, sem atribuir ao aluno frases que ele não disse. O histórico P1–P6 permanece como preparação anterior, não como fonte de novos atores no blueprint final.
+D1–D7 identificam as decisões pessoais efetivamente expressas durante as seis rodadas e o complemento. As sete etapas e os quatro pontos de falha aparecem nas perguntas 3 e 6; todos os participantes/interfaces são nomeados na resposta complementar 7, com citações literais na tabela acima. O detalhamento documental e a montagem da matriz foram feitos pelo assistente, sem atribuir ao aluno frases que ele não disse. O histórico P1–P6 permanece como preparação anterior, não como fonte de novos atores no blueprint final.
